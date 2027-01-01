@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quota-harness"
+version = "0.5.0"
+description = "Local quota harness for coding agents"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+tree-sitter = ["tree-sitter>=0.25,<0.27", "tree-sitter-python>=0.23,<0.26", "tree-sitter-typescript>=0.23,<0.24"]
+gpu = ["torch>=2.5", "transformers>=4.56", "safetensors>=0.5"]
+
+[project.scripts]
+qmh = "qmh.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+qmh = ["*.mjs"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

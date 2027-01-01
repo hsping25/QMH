@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "quota-harness",
+  "version": "0.5.0",
+  "description": "Trusted worktree batch, handoff, and context checkpoints for Codex"
+}

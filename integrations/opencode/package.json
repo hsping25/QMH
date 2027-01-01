@@ -1,0 +1,7 @@
+{
+  "name": "qmh-opencode",
+  "private": true,
+  "type": "module",
+  "exports": "./index.mjs",
+  "dependencies": { "@opencode/plugin": "^2.7.0" }
+}
